@@ -28,15 +28,16 @@ Just run make in the top most directory:
 
 For most codes, make sure you are in one of the directories, like generate for generating system parameters, and make sure you include the proper directories in your c++ file:
 
-`#include "../include/MD.h"`
-`#include "../include/system.h"`
+```
+#include "../include/MD.h"
+#include "../include/system.h"
 
-`int main()`
-`{`
-    `//Your code here`
-    `return 0;`
-`}`
-
+int main()
+{
+    //Your code here
+    return 0;
+}
+```
 Then, run g++ (assuming your source file is called generate.cpp in the generate subdirectory):
 
 `g++ -O3 generate.cpp -o ~/bin/generate`
