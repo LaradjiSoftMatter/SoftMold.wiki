@@ -2,20 +2,21 @@
 
 The workflow for this code is:
 
-1.     Compile MD.cpp to MD. This only needs to be done once, unless you modify MD.cpp.
-2.     Compile a geometry/state generate code. This usually only needs to be done once.
-3.     Run the geometry/state generation code to produce a name.mpd file.
-4.     Run "MD name" to step the simulation state.
-5.     Analyze the results.
+1. Compile MD.cpp to MD. This only needs to be done once, unless you modify MD.cpp.
+2. Compile a geometry/state generate code. This usually only needs to be done once.
+3. Run the geometry/state generation code to produce a name.mpd file.
+4. Run "MD name" to step the simulation state.
+5. Analyze the results.
 
 # Compiling code
 
 This code requires a compiler that supports c++11. These can be added by the following flags:
 
-*     g++, clang, or icc: -std=c++11 or -std=c++0x
-*     This can be guaranteed on University of Memphis clusters with module load gnu13/13.2.0, but isn't strictly necessary.
-*     Additionally, there is an fftw dependency in the structure factor code that can be enabled with module load fftw/3.8.0
-*     visual studio: ?
+* g++, clang, or icc: -std=c++11 or -std=c++0x
+
+This can be guaranteed on University of Memphis clusters with module load gnu13/13.2.0, but isn't strictly necessary.
+Additionally, there is an fftw dependency in the structure factor code that can be enabled with `module load fftw/3.3.10/gcc-8.5.0`
+
 
 ## Compile everything
 
