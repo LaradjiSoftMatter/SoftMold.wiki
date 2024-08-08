@@ -67,18 +67,20 @@ Check the results files. Should be files like frames_testLipo.xzy, potential_tes
 
 Utilizing a cluster, like the University of Memphis BigBlue cluster, just requires a script to automate the above steps. Usually you would have a bash script with a time limit, shared memory CPU-cores, and memory per core, like the following SLURM script:
 
-`#!/bin/bash`
-`#SBATCH --cpus-per-task=8`
-`#SBATCH --time=7-00:00:00`
-`#SBATCH --mem-per-cpu=100M`
-`# The above options will allocate a job with `
-`# 8 CPU-cores and 800 megabytes of memory for 7 days.`
+```
+#!/bin/bash
+#SBATCH --cpus-per-task=8
+#SBATCH --time=7-00:00:00
+#SBATCH --mem-per-cpu=100M
+# The above options will allocate a job with 
+# 8 CPU-cores and 800 megabytes of memory for 7 days.
 
-`# The 'liposome.cpp' code should be compiled before submitting this script!`
-`liposome testLipo $RANDOM 80000 3.45`
+# The 'liposome.cpp' code should be compiled before submitting this script!
+liposome testLipo $RANDOM 80000 3.45
 
-`# The 'MD.cpp' code should be compiled before submitting this script!`
-`MD testLipo`
+# The 'MD.cpp' code should be compiled before submitting this script!
+MD testLipo
+```
 
 # Modifying simulation parameters
 ## MPD formatted file
